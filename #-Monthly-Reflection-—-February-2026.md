@@ -45,6 +45,11 @@ The transaction structure RFC answered a separate class of questions I kept runn
 - **DOB0 compliance.** Badge cells currently store a raw content hash in their data. The DOB0 render protocol defines how clients should interpret that hash and render a visual representation. What I have now is not DOB0-compliant. A wallet that understands the standard would not know how to render it.
 - **Fee calculation.** I settled on 2000 shannons/KW after 1000 was rejected by the mempool. I don't have a principled formula for a given transaction size. The SDK does not abstract this.
 
+## Next
+- Expand the scope of ckb-pop while keeping the mvp minimal
+- Explode `ckb-pop` to a universal, extensible pop module that can be added to different platforms by adding adapters that could be easily implemented by other platforms.
+- Check out CKBoost and see how best CKB-PoP can be implemented therein while expanding to DID (Proof of Personhood).
+
 ## Proof of Participation
 
 - Reference dApp: [ckb-pop.xyz](https://ckb-pop.xyz/#/)
